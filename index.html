@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lemon Ruan | Creative Technologist</title>
+    <meta
+      name="description"
+      content="Interactive personal website for Lemon Ruan, a creative technologist interested in creative coding and web app development."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas class="experience-canvas" aria-hidden="true"></canvas>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Homepage">LR</a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav">
+          <a href="#story">Story</a>
+          <a href="#practice">Practice</a>
+          <a href="#interests">Interests</a>
+          <a href="#future">Future</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero panel reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Creative technologist • web app builder</p>
+            <h1>
+              I’m building toward a practice where interfaces feel alive,
+              playful, and deeply human.
+            </h1>
+            <p class="hero-text">
+              My background is in web app development, and my curiosity is
+              pulling me further into creative coding. This site is both a
+              portfolio and a sketchbook: a place to show what I can build now
+              and what I’m actively growing into.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#practice">Explore the work</a>
+              <a class="button button-secondary" href="#future">See where I’m headed</a>
+            </div>
+          </div>
+
+          <aside class="hero-lab" aria-label="Live site status">
+            <div class="status-row">
+              <p class="status-label">Mode</p>
+              <p class="status-value">Interactive portfolio</p>
+            </div>
+            <div class="status-row">
+              <p class="status-label">Focus</p>
+              <p class="status-value" id="focus-readout">Creative coding</p>
+            </div>
+            <div class="status-row">
+              <p class="status-label">Scroll depth</p>
+              <p class="status-value"><span id="scroll-readout">0</span>%</p>
+            </div>
+            <p class="lab-note">
+              Move your cursor and scroll. The background field reacts as the
+              page moves through my current interests and goals.
+            </p>
+          </aside>
+        </section>
+
+        <section class="section-grid">
+          <section class="panel manifesto reveal" id="story" data-theme="origins">
+            <p class="eyebrow">Story</p>
+            <h2>From app thinking to expressive systems.</h2>
+            <p>
+              I already know how to make digital products useful, structured,
+              and responsive. What excites me now is pushing that foundation
+              toward experiences that are more atmospheric, more tactile, and
+              more emotionally resonant.
+            </p>
+            <p>
+              I’m especially interested in the space between product design and
+              creative technology, where interaction design becomes narrative
+              and code becomes a visual medium.
+            </p>
+          </section>
+
+          <section class="panel timeline reveal" id="practice" data-theme="practice">
+            <div class="section-heading">
+              <div>
+                <p class="eyebrow">Practice</p>
+                <h2>What I can already bring to a team.</h2>
+              </div>
+              <p class="section-kicker">
+                A creative-coding journey grounded in real web development experience.
+              </p>
+            </div>
+
+            <div class="timeline-list">
+              <article class="timeline-card">
+                <span class="timeline-number">01</span>
+                <h3>Web App Development</h3>
+                <p>
+                  I build interfaces with structure, responsiveness, and clear
+                  user flows in mind. That product mindset keeps experimental
+                  work usable instead of chaotic.
+                </p>
+              </article>
+
+              <article class="timeline-card">
+                <span class="timeline-number">02</span>
+                <h3>Frontend Craft</h3>
+                <p>
+                  I enjoy shaping motion, layout, typography, and pacing so the
+                  browser feels less like a template and more like a medium.
+                </p>
+              </article>
+
+              <article class="timeline-card">
+                <span class="timeline-number">03</span>
+                <h3>Creative Exploration</h3>
+                <p>
+                  I’m still early in creative coding, which is exactly why I’m
+                  excited: there’s room to experiment, build a voice, and let
+                  each project become part of that evolution.
+                </p>
+              </article>
+            </div>
+          </section>
+        </section>
+
+        <section class="panel sticky-showcase reveal" id="interests" data-theme="interests">
+          <div class="showcase-copy">
+            <p class="eyebrow">Interests</p>
+            <h2>What I want the web to feel like.</h2>
+            <p>
+              I’m drawn to motion systems, generative visuals, poetic
+              interfaces, immersive storytelling, and interactive portfolios
+              that invite people to play rather than just skim.
+            </p>
+            <p>
+              As you scroll, this section shifts focus to the kinds of work I
+              want to keep making more of.
+            </p>
+          </div>
+
+          <div class="interest-stack">
+            <article class="interest-card is-active" data-focus="Motion systems">
+              <h3>Motion Systems</h3>
+              <p>
+                Transitions and behaviors that help a site feel intentional,
+                cinematic, and alive.
+              </p>
+            </article>
+            <article class="interest-card" data-focus="Generative visuals">
+              <h3>Generative Visuals</h3>
+              <p>
+                Shapes, particles, fields, and patterns that respond to time,
+                input, or narrative progression.
+              </p>
+            </article>
+            <article class="interest-card" data-focus="Playful interfaces">
+              <h3>Playful Interfaces</h3>
+              <p>
+                Work that rewards curiosity and invites people to interact
+                rather than consume passively.
+              </p>
+            </article>
+            <article class="interest-card" data-focus="Story-driven products">
+              <h3>Story-Driven Products</h3>
+              <p>
+                Digital experiences that combine usability with atmosphere,
+                identity, and a memorable point of view.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section-grid">
+          <section class="panel goals reveal" id="future" data-theme="future">
+            <p class="eyebrow">Future</p>
+            <h2>What I’m actively growing toward.</h2>
+            <ul class="goal-list">
+              <li>Developing a body of creative coding experiments that feel distinct and personal.</li>
+              <li>Bringing more animation, generative interaction, and sensory detail into the sites I build.</li>
+              <li>Finding roles and collaborations where technical execution and visual experimentation can coexist.</li>
+            </ul>
+          </section>
+
+          <section class="panel quote-panel reveal">
+            <p class="quote-mark">“</p>
+            <p class="quote-text">
+              I may be early in this medium, but I’m serious about learning it
+              in public and building work that becomes more expressive over time.
+            </p>
+          </section>
+        </section>
+
+        <section class="panel contact-panel reveal" id="contact" data-theme="contact">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>If you’re building something visually ambitious, I’d love to talk.</h2>
+            </div>
+            <p class="section-kicker">
+              Open to opportunities that blend web development, interaction, and experimentation.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:hello@example.com">hello@example.com</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer panel reveal">
+        <p>© <span id="year"></span> Lemon Ruan</p>
+        <p>Designed as an evolving creative-coding portfolio.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
